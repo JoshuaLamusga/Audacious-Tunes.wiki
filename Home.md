@@ -1,0 +1,2 @@
+Users, see the [User Documentation](https://github.com/JoshuaLamusga/Audacious-Tunes/wiki/User-Documentation).  
+Developers, see the [Developer Documentation](https://github.com/JoshuaLamusga/Audacious-Tunes/wiki/Developer-Documentation).
